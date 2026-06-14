@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "campton";
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+:root {
+  --base-color: #eff3f6;
+  --input-display-bkg: #eff2f9;
+  --input-display-shadow: 5px 5px 10px 0 rgba(22, 27, 29, 0.23) inset,
+    -5px -5px 10px 0 #fafbff inset;
+  --numbertext-color: #6e7f8d;
+  --button-bkg-color: #e4ebf1;
+  --button-box-shadow: 10px 10px 20px 0 rgba(22, 27, 29, 0.23),
+    -5px -5px 20px 0 #fafbff;
+  --operator-button-color: rgb(255, 196, 87);
+  --equal-button-bkg-color: #7179a6;
+  --equal-button-color: #e4ebf1;
+}
+.darkmode {
+  --base-color: #292d32;
+  --input-display-bkg: #32363b;
+  --input-display-shadow: -5px -5px 10px 0 rgba(48, 52, 58, 0.23) inset,
+    5px 5px 10px 0 #2a2d32 inset;
+  --numbertext-color: #eff3f6;
+  --button-bkg-color: #282a2e;
+  --button-box-shadow: 10px 10px 20px 0 rgba(42, 45, 50, 0.23),
+    -5px -5px 20px 0 #30343a;
+  --operator-button-color: rgb(255, 196, 87);
+  --equal-button-bkg-color: #7179a6;
+  --equal-button-color: #e4ebf1;
+}
+
+#theme-switch {
+  border-style: none;
+  height: 5rem;
+  width: 5rem;
+  padding: 0;
+  border-radius: 50%;
+  background-color: var(--base-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#theme-switch svg {
+  fill: var(--numbertext-color);
+}
+#theme-switch svg:last-child {
+  display: none;
+}
+.darkmode #theme-switch svg:first-child {
+  display: none;
+}
+.darkmode #theme-switch svg:last-child {
+  display: block;
+}
+
+
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background: #7179a6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+}
+
+.counter {
+    width: fit-content;
+  background: var(--base-color);
+  padding: 3.2rem;
+  border-radius: 1.6rem;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+}
+.counter button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  border: 0;
+  outline: 0;
+  font-size: 2.4rem;
+  fill: var(--numbertext-color);
+  color: var(--numbertext-color);
+  font-weight: 400;
+  font-style: "book";
+  max-width: fit-content;
+  min-width: 6.8rem;
+  height: 6.8rem;
+  border-radius: 1.8rem;
+  background: var(--button-bkg-color);
+  box-shadow: var(--button-box-shadow);
+  cursor: pointer;
+  margin: 0.8rem;
+  padding: 0 0.8rem;
+}
+
+.display {
+  display: flex;
+  justify-content: end;
+  margin: 2rem 0rem;
+}
+.display label {
+    display: flex;
+  align-items: center;
+  flex: 1;
+  color: var(--equal-button-bkg-color);
+  justify-content: center;
+  height: 8.4rem;
+  font-size: 3.2rem;
+  font-weight: 400;
+  border-radius: 1.8rem;
+  margin: 2rem 0rem;
+  text-align: center;
+  background: var(--input-display-bkg);
+  box-shadow: var(--input-display-shadow);
+}
+
+form input.operator {
+  color: var(--operator-button-color);
+}
